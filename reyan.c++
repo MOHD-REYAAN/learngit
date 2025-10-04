@@ -2,19 +2,19 @@
 using namespace std;
 
 int main() {
-    int num1, num2, sum;
+    int num5, num2, sum;
 
     // Ask the user for input
     cout << "Enter first number: ";
-    cin >> num1;
+    cin >> num5;
     cout << "Enter second number: ";
     cin >> num2;
 
     // Calculate sum
-    sum = num1 + num2;
+    sum = num5 + num2;
 
     // Display the result
-    cout << "The sum of " << num1 << " and " << num2 << " is " << sum << endl;
+    cout << "The sum of " << num5 << " and " << num2 << " is " << sum << endl;
 
     return 0;
 }
