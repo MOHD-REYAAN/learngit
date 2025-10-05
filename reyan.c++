@@ -9,6 +9,7 @@ int main() {
     cin >> num5;
     cout << "Enter second number: ";
     cin >> num2;
+    cout<<"hello"<<endl;
 
     // Calculate sum
     sum = num5 + num2;
